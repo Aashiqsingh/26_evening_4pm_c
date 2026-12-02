@@ -29,3 +29,7 @@ ans = a++ + d-- + --d + c-- + --d + --c + --b + b++ + c++ + d++ + ++d + c++ + ++
 1 : 1
 
 Take a input amount form user and convert into all notes;
+
+
+1. print all even number between 1 to 100
+2. print all odd number between 1 to 100 without using if else
