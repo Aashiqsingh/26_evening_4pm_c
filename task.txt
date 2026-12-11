@@ -33,3 +33,9 @@ Take a input amount form user and convert into all notes;
 
 1. print all even number between 1 to 100
 2. print all odd number between 1 to 100 without using if else
+
+
+Array 1 d.
+1. find the sum and average of all elements in array
+3. find the second largest and second smallest element in array
+4. find the duplicate element in array
