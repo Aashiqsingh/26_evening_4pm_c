@@ -53,3 +53,7 @@ Logical &&
 0 1       0        1
 1 0       0        1
 1 1       1        1
+
+
+Array : Array is a collection of similar data type
+Array always start from 0 index

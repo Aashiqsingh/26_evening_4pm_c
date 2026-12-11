@@ -34,3 +34,7 @@ void main()
 
 // pallindrome : 121 : 121
 // 153 : 351 
+
+
+// armstrong number 
+// 153 : 1 + 125 + 27 = 153
