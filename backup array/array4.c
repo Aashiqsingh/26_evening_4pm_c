@@ -32,3 +32,11 @@ void main()
         printf("Grade: B\n");
     }
 }
+
+19 76 45 89 34
+
+45 
+100
+
+not 
+45 found element  at 3rd position
