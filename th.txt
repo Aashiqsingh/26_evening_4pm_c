@@ -64,3 +64,7 @@ float - 4
 char - 1
 double - 8
 long int - 8
+
+
+Employee structure  : 
+id , name , salary , age ---> crud operator : create , read , update , delete
