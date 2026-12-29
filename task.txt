@@ -39,3 +39,8 @@ Array 1 d.
 1. find the sum and average of all elements in array
 3. find the second largest and second smallest element in array
 4. find the duplicate element in array
+
+
+3d array task :
+1. sum of total element
+2. matrix wise sum 
