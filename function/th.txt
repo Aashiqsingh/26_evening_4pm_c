@@ -1,0 +1,42 @@
+There are two types of function 
+1. predefined function
+2. user defined function
+
+function defination:
+Function is a block of code that is used to perform a specific task. 
+It is a reusable piece of code that can be called multiple times in a program.
+- write once and use it multiple times
+
+{
+
+}
+
+
+user defined function 4 types
+1. without argument without return type
+2. with argument without return type
+3. without argument with return type
+4. with argument with return type
+
+
+
+
+predefined function
+-------------------
+1. print()
+2. input()
+3. len()
+4. type()
+5. id()
+6. sum()
+7. min()
+8. max()
+9. abs()
+10. round()
+11. pow()
+12. sqrt()
+13. range()
+14. ord()
+15. chr()
+16. bin()
+17. oct()
