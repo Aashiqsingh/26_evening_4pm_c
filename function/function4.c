@@ -15,6 +15,8 @@ void arts(int per,char fname[])
     printf("%s your admision is confirmed in arts with per %d",fname,per);
 }
 
+// void test(int a,int b,int c)
+
 void main()
 {
     int per;
